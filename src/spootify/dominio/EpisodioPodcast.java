@@ -1,5 +1,7 @@
 package spootify.dominio;
 
+import spootify.visitor.*;
+
 public class EpisodioPodcast extends Audio {
 	private String nombrePodcast;
 	private int numeroEpisodio;

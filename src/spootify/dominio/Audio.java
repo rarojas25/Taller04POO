@@ -1,5 +1,7 @@
 package spootify.dominio;
 
+import spootify.visitor.*;
+
 public abstract class Audio {
 	private String titulo;
 	private String rutaSonido;

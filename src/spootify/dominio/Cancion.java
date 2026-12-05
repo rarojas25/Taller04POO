@@ -1,5 +1,7 @@
 package spootify.dominio;
 
+import spootify.visitor.*;
+
 public class Cancion extends Audio {
 	private String artista;
 	private String genero;

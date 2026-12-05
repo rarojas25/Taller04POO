@@ -69,6 +69,10 @@ public class ContadorVisitante implements VisitanteAudio {
 		return armarTexto(conteoCanciones);
 	}
 	
+	public String getArtistaMasVisto() {
+		return armarTexto(conteoArtistas);
+	}
+	
 	public String getPodcastMasVisto() {
 		return armarTexto(conteoPodcasts);
 	}

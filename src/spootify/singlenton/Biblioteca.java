@@ -3,11 +3,7 @@ package spootify.singlenton;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-import spootify.dominio.Audio;
-import spootify.dominio.Cancion;
-import spootify.dominio.EpisodioPodcast;
-import spootify.dominio.Playlist;
-import spootify.dominio.Podcast;
+import spootify.dominio.*;
 
 public class Biblioteca {
 	

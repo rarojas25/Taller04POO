@@ -13,7 +13,7 @@ public class AudioFactory {
 			if(partes.length != 6) {
 				throw new IllegalArgumentException("Una cancion necesita 6 campos y tiene " + partes.length);
 			}
-			return new Cancion(partes[1], partes[2], partes[2], partes[3], partes[4], partes[5]);
+			return new Cancion(partes[1], partes[2], partes[3], partes[4], partes[5]);
 		}
 		if(tipo.equals("podcast")) {
 			if(partes.length != 6) {

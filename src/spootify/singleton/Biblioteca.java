@@ -1,8 +1,7 @@
-package spootify.singlenton;
-
+package spootify.singleton;
+import spootify.logica.LectorBiblioteca;
 import java.util.ArrayList;
 import java.util.HashMap;
-
 import spootify.dominio.*;
 
 public class Biblioteca {
@@ -28,7 +27,7 @@ public class Biblioteca {
 		return instancia;
 	}
 	
-	public void cargarDesdearchivo(String ruta) {
+	public void cargarDesdeArchivo(String ruta) {
 		audios.clear();
 		podcasts.clear();
 		errores.clear();

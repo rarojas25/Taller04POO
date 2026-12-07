@@ -7,7 +7,7 @@ import spootify.visitor.ContadorVisitante;
 public class Estadisticas {
 	private ArrayList<Audio> historial;
 	private ArrayList<Audio> saltados;
-	private Long microsegundosEscuchados;
+	private long microsegundosEscuchados;
 	
 	public Estadisticas(){
 		historial = new ArrayList<Audio>();
@@ -23,11 +23,11 @@ public class Estadisticas {
 		saltados.add(audio);
 	}
 	
-	public void sumarMicrosegundos(Long microsegundos) {
+	public void sumarMicrosegundos(long microsegundos) {
 		microsegundosEscuchados += microsegundos;
 	}
 	
-	public Long gerMicrosegundosEscuchados() {
+	public long getMicrosegundosEscuchados() {
 		return microsegundosEscuchados;
 	}
 	

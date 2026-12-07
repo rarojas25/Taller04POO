@@ -39,7 +39,7 @@ public abstract class Audio {
 	
 	public boolean coincideConBusqueda(String texto) {
 		String buscado = texto.toLowerCase();
-		return titulo.toLowerCase().contains(buscado) || getSubtitulo()buscado.toLowerCase().contains(buscado);
+		return titulo.toLowerCase().contains(buscado) || getSubtitulo().toLowerCase().contains(buscado);
 	
 	}
 }

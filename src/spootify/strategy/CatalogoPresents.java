@@ -2,7 +2,7 @@ package spootify.strategy;
 
 import java.util.ArrayList;
 
-public class CatalogoPresent {
+public class CatalogoPresents {
 	
 	public static ArrayList<PresetEcualizador> crearPresent(){
 		
@@ -19,7 +19,7 @@ public class CatalogoPresent {
 		return present;
 	}
 	
-	public static PresetEcualizador crearPresentIncial() {
+	public static PresetEcualizador crearPresetInicial() {
 		return new PresetPorBandas("Flat", 1.0, 1.0, 1.0);
 	}
 }

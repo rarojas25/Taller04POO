@@ -2,9 +2,9 @@ package spootify.strategy;
 
 import java.util.ArrayList;
 
-public class CatalogoPresents {
+public class CatalogoPresets {
 	
-	public static ArrayList<PresetEcualizador> crearPresent(){
+	public static ArrayList<PresetEcualizador> crearPreset(){
 		
 		ArrayList<PresetEcualizador> present = new ArrayList<PresetEcualizador>();
 		

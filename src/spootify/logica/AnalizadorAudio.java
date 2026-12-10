@@ -6,7 +6,7 @@ public class AnalizadorAudio {
 	public static final double DB_MINIMO = -60.0;
 	private static final double VENTANA_SEG = 0.03;
 	
-	public static double calcularDecibles(byte[] datos, AudioFormat formato, int frameActual) {
+	public static double calcularDecibeles(byte[] datos, AudioFormat formato, int frameActual) {
 		int tamFrame = formato.getFrameSize();
 		if(tamFrame <= 0 || frameActual < 0) {
 			return DB_MINIMO;

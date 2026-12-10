@@ -27,7 +27,7 @@ public class Reproductor {
 	private OyenteReproductor oyente;
 	
 	public Reproductor() {
-		preset = CatalogoPresents.crearPresetInicial();
+		preset = CatalogoPresets.crearPresetInicial();
 		modo = new ModoNormal();
 		cola = new ArrayList<Audio>();
 		indiceActual = -1;
@@ -72,7 +72,7 @@ public class Reproductor {
 		if(clip == null || datosProcesados == null) {
 			return AnalizadorAudio.DB_MINIMO;
 		}
-		return AnalizadorAudio.calcularDecibles(datosOriginales, formato, clip.getFramePosition());
+		return AnalizadorAudio.calcularDecibeles(datosOriginales, formato, clip.getFramePosition());
 	}
 	
 	public double getMinutosEscuchados() {
@@ -130,6 +130,14 @@ public class Reproductor {
 			return;
 		}
 		estadisticas.registrarSalto(audioActual);
+		cambiarAudio(true, false);
+	}
+	
+	public void anterior() {
+		if(audioActual == null) {
+			return;
+		}
+		estadisticas.registrarSalto(audioActual);
 		cambiarAudio(false, false);
 	}
 	
@@ -156,7 +164,7 @@ public class Reproductor {
 		if(clip == null || datosOriginales == null) {
 			return;
 		}
-		Long posicion = clip.getMicrosecondPosition();
+		long posicion = clip.getMicrosecondPosition();
 		boolean estabaPausado = pausado;
 		clip.stop();
 		clip.close();
@@ -364,7 +372,7 @@ public class Reproductor {
 	
 	private void avisarCambio(Audio audio) {
 		if(oyente != null) {
-			oyente.audioCambio(audio);
+			oyente.audioCambiado(audio);
 		}
 	}
 	

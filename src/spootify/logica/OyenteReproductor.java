@@ -4,6 +4,6 @@ import spootify.dominio.Audio;
 
 public interface OyenteReproductor {
 
-	void audioCambio(Audio audio);
+	void audioCambiado(Audio audio);
 	void errorReproduccion(String mensaje);
 }

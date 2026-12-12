@@ -45,7 +45,7 @@ public class PresetPorBandas implements PresetEcualizador {
 			double x = muestra;
 			
 			suaveFuerte[canal] += kFuerte * (x - suaveFuerte[canal]);
-			suaveFuerte[canal] += kLeve * (x - suaveLeve[canal]);
+			suaveLeve[canal] += kLeve * (x - suaveLeve[canal]);
 			double graves = suaveFuerte[canal];
 			double agudos = x - suaveLeve[canal];
 			double medios = x- graves -  agudos;

@@ -71,7 +71,7 @@ public class PanelPlaylists extends JPanel{
 		add(columnas, BorderLayout.CENTER);
 		
 		JPanel botones = new JPanel(new FlowLayout(FlowLayout.CENTER, 15, 5));
-		JButton botonNueva = Estilo.crearBoton("Nueva platlist");
+		JButton botonNueva = Estilo.crearBoton("Nueva playlist");
 		botonNueva.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				crearPlaylist();
@@ -106,7 +106,7 @@ public class PanelPlaylists extends JPanel{
 		int seleccionada = listaPlaylists.getSelectedIndex();
 		modeloPlaylists.clear();
 		
-		ArrayList<Playlist> playlists = Biblioteca.getInstacia().getPlaylists();
+		ArrayList<Playlist> playlists = Biblioteca.getInstancia().getPlaylists();
 		
 		for(int i = 0; i < playlists.size(); i++) {
 			modeloPlaylists.addElement(playlists.get(i));
@@ -115,7 +115,7 @@ public class PanelPlaylists extends JPanel{
 			listaPlaylists.setSelectedIndex(seleccionada);
 		}
 		modeloCanciones.clear();
-		ArrayList<Cancion> canciones = Biblioteca.getInstacia().getCanciones();
+		ArrayList<Cancion> canciones = Biblioteca.getInstancia().getCanciones();
 		for(int i = 0; i < canciones.size(); i++) {
 			modeloCanciones.addElement(canciones.get(i));
 		}
@@ -140,7 +140,7 @@ public class PanelPlaylists extends JPanel{
 			return;
 		}
 		try {
-			Biblioteca.getInstacia().crearPlaylist(nombre);
+			Biblioteca.getInstancia().crearPlaylist(nombre);
 			actualizar();
 			listaPlaylists.setSelectedIndex(modeloPlaylists.size() - 1);
 		}catch(IllegalArgumentException e) {

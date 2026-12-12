@@ -17,7 +17,7 @@ public class Estilo {
 	public static final Font FUENTE_GRANDE = new Font("SansSerif", Font.BOLD, 20);
 
 	public static void aplicarTema() {
-		UIManager.put("Panel.backgroud", FONDO);
+		UIManager.put("Panel.background", FONDO);
 		UIManager.put("Label.foreground", TEXTO);
 		UIManager.put("OptionPane.background", FONDO);
 		UIManager.put("OptionPane.messageForeground", TEXTO);
@@ -66,7 +66,7 @@ public class Estilo {
 	public static String formatearTiempo(double segundos) {
 		int total = (int) segundos;
 		int minutos = total / 60;
-		int resto = total & 60;
+		int resto = total % 60;
 		if(resto < 10) {
 			return minutos + ":0" + resto;
 		}

@@ -16,8 +16,8 @@ public class ModoPorDuracion implements ModoReproduccion{
 		for(int i = 0; i < resultado.size(); i++) {
 			Cancion actual = resultado.get(i);
 			int j = i - 1;
-			while(j <= 0 && resultado.get(j).getDuracionSegundos() > actual.getDuracionSegundos()) {
-				resultado.set(j + 1, resultado.get(i));
+			while(j >= 0 && resultado.get(j).getDuracionSegundos() > actual.getDuracionSegundos()) {
+				resultado.set(j + 1, resultado.get(j));
 				j--;
 			}
 			resultado.set(j + 1, actual);

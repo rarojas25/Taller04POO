@@ -69,7 +69,7 @@ public class Reproductor {
 	}
 	
 	public double getDecibelesActuales() {
-		if(clip == null || datosProcesados == null) {
+		if(clip == null || datosOriginales == null) {
 			return AnalizadorAudio.DB_MINIMO;
 		}
 		return AnalizadorAudio.calcularDecibeles(datosOriginales, formato, clip.getFramePosition());
@@ -192,7 +192,7 @@ public class Reproductor {
 		datosProcesados = null;
 		pausado = false;
 		avisarCambio(null);
-		avisarError("No se pudo aplicarel preset al audio");
+		avisarError("No se pudo aplicar el preset al audio");
 	}
 	
 	public void actualizar() {

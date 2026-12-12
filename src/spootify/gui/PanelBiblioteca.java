@@ -95,7 +95,7 @@ public class PanelBiblioteca extends JPanel{
 	}
 		
 	private void filtrar() {
-		ArrayList<Audio> resultado = Biblioteca.getInstacia().buscar(campoBusqueda.getText());
+		ArrayList<Audio> resultado = Biblioteca.getInstancia().buscar(campoBusqueda.getText());
 		modeloLista.clear();
 		for(int i = 0; i < resultado.size(); i++) {
 			modeloLista.addElement(resultado.get(i));
@@ -118,7 +118,7 @@ public class PanelBiblioteca extends JPanel{
 			JOptionPane.showMessageDialog(this, "Selecciona al menos una canción de la lista");
 			return;
 		}
-		ArrayList<Playlist> playlists = Biblioteca.getInstacia().getPlaylists();
+		ArrayList<Playlist> playlists = Biblioteca.getInstancia().getPlaylists();
 		if(playlists.isEmpty()) {
 			JOptionPane.showMessageDialog(this, "Primero crea una playlist en la pestaña Playlists.");
 			return;

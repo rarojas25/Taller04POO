@@ -50,7 +50,7 @@ public class Visualizador extends JPanel{
 			}
 			
 			int cantidad = historial.size();
-			if(cantidad > 2) {
+			if(cantidad < 2) {
 				return;
 			}
 			int[] xs = new int[cantidad];

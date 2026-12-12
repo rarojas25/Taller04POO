@@ -1,9 +1,7 @@
-cancion;Nivel Uno;Rocío;Chiptune;sonidos/nivel_uno.wav;portadas/nivel_uno.png
-cancion;Tarde de Estudio;Rocío;Lo-Fi;sonidos/tarde_de_estudio.wav;portadas/tarde_de_estudio.png
-cancion;Garaje a Todo Volumen;Rocío;Rock;sonidos/garaje_volumen.wav;portadas/garaje_volumen.png
-cancion;Brisa de Bossa;Rocío;Bossa Nova;sonidos/brisa_bossa.wav;portadas/brisa_bossa.png
-cancion;Pista de Baile;Rocío;House;sonidos/pista_baile.wav;portadas/pista_baile.png
-cancion;Vals de Medianoche;Rocío;Clásica;sonidos/vals_medianoche.wav;portadas/vals_medianoche.png
-podcast;Ep 1 - Amanecer;Paisajes Sonoros;1;sonidos/paisajes_e1.wav;portadas/paisajes.png
-podcast;Ep 2 - Lluvia en la Ciudad;Paisajes Sonoros;2;sonidos/paisajes_e2.wav;portadas/paisajes.png
-podcast;Ep 3 - Noche Estrellada;Paisajes Sonoros;3;sonidos/paisajes_e3.wav;portadas/paisajes.png
+cancion;Vals de Medianoche;Chopin Nocturne;Clasica;sonidos/vals_medianoche.wav;portadas/vals_medianoche.jpeg
+cancion;Brisa Bossa;Rio Jazz Quartet;Bossa Nova;sonidos/brisa_bossa.wav;portadas/brisa_bossa.jpeg
+cancion;Pista de Baile;Synthwave Project;Electronica;sonidos/pista_baile.wav;portadas/pista_baile.jpeg
+cancion;Tarde de Estudio;Chill Lofi;Lo-Fi;sonidos/tarde_de_estudio.wav;portadas/tarde_de_estudio.jpeg
+podcast;Episodio 1;Paisajes Sonoros;1;sonidos/paisajes_e1.wav;portadas/paisajes_e1.jpeg
+podcast;Episodio 2;Paisajes Sonoros;2;sonidos/paisajes_e2.wav;portadas/paisajes_e2.jpeg
+podcast;Episodio 3;Paisajes Sonoros;3;sonidos/paisajes_e3.wav;portadas/paisajes_e3.jpeg

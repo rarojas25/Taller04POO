@@ -20,7 +20,7 @@ public class Biblioteca {
 		errores = new ArrayList<String>();
 	}
 	
-	public static Biblioteca getInstacia() {
+	public static Biblioteca getInstancia() {
 		if(instancia == null) {
 			instancia = new Biblioteca();
 		}
@@ -88,9 +88,12 @@ public class Biblioteca {
 
 	public Playlist crearPlaylist(String nombre) {
 		String nombreLimpio = nombre.trim();
+		if(nombreLimpio.isEmpty()) {
+			throw new IllegalArgumentException("El nombre de la playlist no puede estar vacío.");
+		}
 		for(int i = 0; i < playlists.size(); i++){
-			if(nombreLimpio.isEmpty()) {
-				throw new IllegalArgumentException("Ya hiciste una playlist con ese nombre");
+			if(playlists.get(i).getNombre().equalsIgnoreCase(nombreLimpio)) {
+				throw new IllegalArgumentException("Ya hiciste una playlist con ese nombre.");
 			}
 		}
 		Playlist playlist = new Playlist(nombreLimpio);

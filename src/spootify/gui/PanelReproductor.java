@@ -56,7 +56,7 @@ public class PanelReproductor extends JPanel implements OyenteReproductor {
 		
 		barraProgreso = new JProgressBar(0, 1000);
 		barraProgreso.setForeground(Estilo.VERDE);
-		barraProgreso.setBackground(Estilo.VERDE);
+		barraProgreso.setBackground(Estilo.PANEL);
 		barraProgreso.setBorderPainted(false);
 		etiquetaTiempo = Estilo.crearEtiqueta("0:00 / 0:00", Estilo.FUENTE_NORMAL, Estilo.TEXTO_SUAVE);
 		JPanel panelProgreso = new JPanel(new BorderLayout(10, 0));
@@ -124,7 +124,7 @@ public class PanelReproductor extends JPanel implements OyenteReproductor {
 			botonPausa.setText("Pausar");
 		}else {
 			etiquetaTitulo.setText(audio.getTitulo());
-			etiquetaTitulo.setText(audio.getSubtitulo());
+			etiquetaSubtitulo.setText(audio.getSubtitulo());
 			panelPortada.cargarImagen(audio.getRutaPortada());
 			botonPausa.setText("Pausa");
 		}

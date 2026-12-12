@@ -17,7 +17,7 @@ public class AudioFactory {
 		}
 		if(tipo.equals("podcast")) {
 			if(partes.length != 6) {
-				throw new IllegalArgumentException("Una cancion necesita 6 campos y tiene " + partes.length);
+				throw new IllegalArgumentException("Un episodio necesita 6 campos y tiene " + partes.length);
 			}
 			try {
 				int numero = Integer.parseInt(partes[3]);

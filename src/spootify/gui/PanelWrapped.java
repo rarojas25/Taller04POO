@@ -16,7 +16,7 @@ class PanelWrapped extends JPanel{
 		this.reproductor = reproductor;
 		setLayout(new BorderLayout(10,10));
 		setBorder(BorderFactory.createEmptyBorder(15, 15, 15, 15));
-		add(Estilo.crearEtiqueta("Tu SPOOtify Wrapped", Estilo.FUENTE_TITULO, Estilo.VERDE), BorderLayout.NORTH);
+		add(Estilo.crearEtiqueta("Tu SPOOtify Wrapped", Estilo.FUENTE_TITULO, Estilo.AZUL), BorderLayout.NORTH);
 		
 		valorMinutos = new JLabel();
 		valorMasEscuchada = new JLabel();
@@ -38,7 +38,7 @@ class PanelWrapped extends JPanel{
 		JPanel tarjeta = new JPanel(new BorderLayout());
 		tarjeta.setBackground(Estilo.PANEL);
 		tarjeta.setBorder(BorderFactory.createCompoundBorder(
-				BorderFactory.createLineBorder(Estilo.VERDE), 
+				BorderFactory.createLineBorder(Estilo.AZUL), 
 				BorderFactory.createEmptyBorder(8, 15, 8, 15)));
 		valor.setFont(Estilo.FUENTE_GRANDE);
 		valor.setForeground(Estilo.TEXTO);

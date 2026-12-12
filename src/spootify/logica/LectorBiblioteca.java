@@ -58,7 +58,7 @@ public class LectorBiblioteca {
 			}
 			audios.add(audio);
 		}catch(IllegalArgumentException e) {
-			errores.add("Linea" + numeroLinea + ": " + e.getMessage());
+			errores.add("Linea " + numeroLinea + ": " + e.getMessage());
 		}
 	}
 	

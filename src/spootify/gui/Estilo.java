@@ -5,11 +5,11 @@ import javax.swing.*;
 
 public class Estilo {
 	
-	public static final Color FONDO = new Color(18, 18, 18);
-	public static final Color PANEL = new Color(35, 35, 35);
-	public static final Color TEXTO = Color.WHITE;
-	public static final Color TEXTO_SUAVE = new Color(175, 175, 175);
-	public static final Color VERDE = new Color(30, 215, 96);
+	public static final Color FONDO = new Color(10, 17, 30);
+	public static final Color PANEL = new Color(20, 32, 54);
+	public static final Color TEXTO = new Color(235, 242, 250);
+	public static final Color TEXTO_SUAVE = new Color(148, 168, 196);
+	public static final Color AZUL = new Color(56, 189, 248);
 	
 	public static final Font FUENTE_NORMAL = new Font("SansSerif", Font.PLAIN, 14);
 	public static final Font FUENTE_NEGRITA = new Font("SansSerif", Font.BOLD, 14);
@@ -31,7 +31,7 @@ public class Estilo {
 	public static JButton crearBoton(String texto) {
 		
 		JButton boton = new JButton(texto);
-		boton.setBackground(VERDE);
+		boton.setBackground(AZUL);
 		boton.setForeground(Color.BLACK);
 		boton.setFont(FUENTE_NEGRITA);
 		boton.setFocusPainted(false);
@@ -48,7 +48,7 @@ public class Estilo {
 	public static void estilizarLista(JList<?> lista) {
 		lista.setBackground(PANEL);
 		lista.setForeground(TEXTO);
-		lista.setSelectionBackground(VERDE);
+		lista.setSelectionBackground(AZUL);
 		lista.setSelectionForeground(Color.BLACK);
 		lista.setFont(FUENTE_NORMAL);
 	}
@@ -56,9 +56,9 @@ public class Estilo {
 	public static JScrollPane crearScrollConTitulo(JList<?> lista, String titulo) {
 		JScrollPane scroll = new JScrollPane(lista);
 		scroll.setBorder(BorderFactory.createTitledBorder(
-				BorderFactory.createLineBorder(VERDE), titulo, 
+				BorderFactory.createLineBorder(AZUL), titulo, 
 				javax.swing.border.TitledBorder.LEFT, javax.swing.border.TitledBorder.TOP, 
-				FUENTE_NEGRITA, VERDE));
+				FUENTE_NEGRITA, AZUL));
 		scroll.getViewport().setBackground(PANEL);
 		return scroll;
 	}

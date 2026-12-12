@@ -48,7 +48,7 @@ public class PanelImagen extends JPanel{
 		BufferedImage dibujo = new BufferedImage(300, 300, BufferedImage.TYPE_INT_RGB);
 		Graphics2D g2 = dibujo.createGraphics();
 		g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
-		g2.setPaint(new GradientPaint(0, 0, Estilo.VERDE, 300, 300, new Color(10, 60, 30)));
+		g2.setPaint(new GradientPaint(0, 0, Estilo.AZUL, 300, 300, new Color(12, 24, 48)));
 		g2.fillRect(0, 0, 300, 300);
 		g2.setColor(Color.WHITE);
 		g2.setFont(new Font("SansSerif", Font.BOLD, 40));

@@ -48,14 +48,14 @@ public class PanelReproductor extends JPanel implements OyenteReproductor {
 		
 		panelPortada = new PanelImagen();
 		visualizador = new Visualizador();
-		visualizador.setBorder(BorderFactory.createLineBorder(Estilo.VERDE));
+		visualizador.setBorder(BorderFactory.createLineBorder(Estilo.AZUL));
 		JPanel panelCentro = new JPanel(new GridLayout(1, 2, 15, 0));
 		panelCentro.add(panelPortada);
 		panelCentro.add(visualizador);
 		add(panelCentro, BorderLayout.CENTER);
 		
 		barraProgreso = new JProgressBar(0, 1000);
-		barraProgreso.setForeground(Estilo.VERDE);
+		barraProgreso.setForeground(Estilo.AZUL);
 		barraProgreso.setBackground(Estilo.PANEL);
 		barraProgreso.setBorderPainted(false);
 		etiquetaTiempo = Estilo.crearEtiqueta("0:00 / 0:00", Estilo.FUENTE_NORMAL, Estilo.TEXTO_SUAVE);
@@ -126,7 +126,7 @@ public class PanelReproductor extends JPanel implements OyenteReproductor {
 			etiquetaTitulo.setText(audio.getTitulo());
 			etiquetaSubtitulo.setText(audio.getSubtitulo());
 			panelPortada.cargarImagen(audio.getRutaPortada());
-			botonPausa.setText("Pausa");
+			botonPausa.setText("Pausar");
 		}
 	}
 	private void actualizarPantalla() {

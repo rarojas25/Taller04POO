@@ -2,6 +2,6 @@ cancion;Vals de Medianoche;Chopin Nocturne;Clasica;sonidos/vals_medianoche.wav;p
 cancion;Brisa Bossa;Rio Jazz Quartet;Bossa Nova;sonidos/brisa_bossa.wav;portadas/brisa_bossa.jpeg
 cancion;Pista de Baile;Synthwave Project;Electronica;sonidos/pista_baile.wav;portadas/pista_baile.jpeg
 cancion;Tarde de Estudio;Chill Lofi;Lo-Fi;sonidos/tarde_de_estudio.wav;portadas/tarde_de_estudio.jpeg
-podcast;Episodio 1;Paisajes Sonoros;1;sonidos/paisajes_e1.wav;portadas/paisajes_e1.jpeg
-podcast;Episodio 2;Paisajes Sonoros;2;sonidos/paisajes_e2.wav;portadas/paisajes_e2.jpeg
-podcast;Episodio 3;Paisajes Sonoros;3;sonidos/paisajes_e3.wav;portadas/paisajes_e3.jpeg
+podcast;Ecos del Valle;Paisajes Sonoros;1;sonidos/paisajes_e1.wav;portadas/paisajes.jpeg
+podcast;Atardecer en el Nivel;Paisajes Sonoros;2;sonidos/paisajes_e2.wav;portadas/nivel_uno.jpeg
+podcast;Luces sobre el Horizonte;Paisajes Sonoros;3;sonidos/paisajes_e3.wav;portadas/garaje_volumen.jpeg

@@ -39,15 +39,15 @@ public class PanelEcualizador extends JPanel {
 	}
 	
 	private void crearComponentes() {
-		etiquetaPreset = Estilo.crearEtiqueta(" ", Estilo.FUENTE_TITULO, Estilo.VERDE);
+		etiquetaPreset = Estilo.crearEtiqueta(" ", Estilo.FUENTE_TITULO, Estilo.AZUL);
 		add(etiquetaPreset, BorderLayout.NORTH);
 		
 		ArrayList<PresetEcualizador> presets = CatalogoPresets.crearPreset();
 		JPanel panelPresets = new JPanel(new GridLayout(presets.size(), 1, 0, 5));
 		panelPresets.setBorder(BorderFactory.createTitledBorder(
-				BorderFactory.createLineBorder(Estilo.VERDE), "Presets", 
+				BorderFactory.createLineBorder(Estilo.AZUL), "Presets", 
 				javax.swing.border.TitledBorder.LEFT, javax.swing.border.TitledBorder.TOP,
-				Estilo.FUENTE_NEGRITA, Estilo.VERDE));
+				Estilo.FUENTE_NEGRITA, Estilo.AZUL));
 		
 		ButtonGroup grupo = new ButtonGroup();
 		for(int i = 0; i < presets.size(); i++) {
@@ -87,7 +87,7 @@ public class PanelEcualizador extends JPanel {
 	
 	private JProgressBar crearBarra() {
 		JProgressBar barra = new JProgressBar(SwingConstants.VERTICAL, 0, 20);
-		barra.setForeground(Estilo.VERDE);
+		barra.setForeground(Estilo.AZUL);
 		barra.setBackground(Estilo.PANEL);
 		barra.setBorderPainted(false);
 		return barra;
@@ -106,9 +106,9 @@ public class PanelEcualizador extends JPanel {
 	
 	private void mostrarBandas(PresetEcualizador preset) {
 		double[] bandas = preset.getBandas();
-		barraGraves.setValue((int) Math.round(bandas[0] - 10));
-		barraMedios.setValue((int) Math.round(bandas[1] - 10));
-		barraAgudos.setValue((int) Math.round(bandas[2] - 10));
+		barraGraves.setValue((int) Math.round(bandas[0] * 10));
+		barraMedios.setValue((int) Math.round(bandas[1] * 10));
+		barraAgudos.setValue((int) Math.round(bandas[2] * 10));
 		valorGraves.setText("x" + bandas[0]);
 		valorMedios.setText("x" + bandas[1]);
 		valorAgudos.setText("x" + bandas[2]);

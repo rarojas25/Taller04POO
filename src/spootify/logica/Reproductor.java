@@ -69,10 +69,14 @@ public class Reproductor {
 	}
 	
 	public double getDecibelesActuales() {
-		if(clip == null || datosOriginales == null) {
+		if(clip == null) {
 			return AnalizadorAudio.DB_MINIMO;
 		}
-		return AnalizadorAudio.calcularDecibeles(datosOriginales, formato, clip.getFramePosition());
+		byte[] muestraDatos = (datosProcesados != null) ? datosProcesados : datosOriginales;
+		if(muestraDatos == null || formato == null) {
+			return AnalizadorAudio.DB_MINIMO;
+		}
+		return AnalizadorAudio.calcularDecibeles(muestraDatos, formato, clip.getFramePosition());
 	}
 	
 	public double getMinutosEscuchados() {
@@ -148,7 +152,10 @@ public class Reproductor {
 		}
 		ArrayList<Cancion> restantes = new ArrayList<Cancion>();
 		for(int i = indiceActual + 1; i < cola.size(); i++) {
-			restantes.add((Cancion) cola.get(i));
+			Audio elemento = cola.get(i);
+			if(elemento instanceof Cancion) {
+				restantes.add((Cancion) elemento);
+			}
 		}
 		ArrayList<Cancion> reordenadas = modo.ordenar(restantes, playlistActual.getCanciones());
 		ArrayList<Audio> nuevaCola = new ArrayList<Audio>();

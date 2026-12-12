@@ -61,7 +61,7 @@ public class Visualizador extends JPanel{
 				ys[i] = margen + (int) ((-historial.get(i) / rango) * areaAlto);
 			}
 			g2.setStroke(new BasicStroke(2f));
-			g2.setColor(Estilo.VERDE);
+			g2.setColor(Estilo.AZUL);
 			g2.drawPolyline(xs, ys, cantidad);
 	}
 }
